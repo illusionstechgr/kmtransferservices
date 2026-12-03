@@ -1,0 +1,25 @@
+{
+  "name": "KM Transfer Services — Private Transfers in Mykonos",
+  "short_name": "KM Transfers",
+  "description": "Private chauffeur transfers in Mykonos — airport, port, beach clubs and nightlife, 24 hours a day.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FDFCF8",
+  "theme_color": "#141B24",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "images/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
